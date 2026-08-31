@@ -1,5 +1,3 @@
-# Ledgerly — Product Specification
-
 **Version:** 1.0
 **Status:** Product Definition
 **Product Type:** Personal finance management application
